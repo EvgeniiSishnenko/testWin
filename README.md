@@ -11,22 +11,7 @@
 - Конфигурация через `.env` для dev/prod окружений (база API, учётные данные, шаблон страницы, брендирование).
 - Архитектура по FSD: `app/`, `pages/`, `widgets/`, `features/`, `entities/`, `shared/`.
 
-## Быстрый старт
-
-```bash
-pnpm install
-pnpm run dev
-```
-
 Приложение будет доступно по адресу <http://localhost:5173>.
-
-## Сборка и проверка
-
-```bash
-pnpm run lint   # проверка ESLint
-pnpm run build  # проверка типов и production-бандл
-pnpm run preview
-```
 
 ## Настройки окружения
 
